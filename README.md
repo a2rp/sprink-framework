@@ -28,36 +28,36 @@ Some chapters show a minimal dependency or configuration fragment rather than a 
 
 | Chapter | Subject | Status |
 |---|---|---|
-| 00 | [Java and web foundations](chapters/00-java-and-web-foundations.md) | Complete |
-| 01 | [Spring Framework overview and architecture](chapters/01-spring-framework-overview-and-architecture.md) | Complete |
-| 02 | [IoC container and application context](chapters/02-ioc-container-and-application-context.md) | Complete |
-| 03 | [Beans, configuration, and lifecycle](chapters/03-beans-configuration-and-lifecycle.md) | Complete |
-| 04 | [Dependency injection and autowiring](chapters/04-dependency-injection-and-autowiring.md) | Complete |
-| 05 | [Component scanning and bean scopes](chapters/05-component-scanning-and-bean-scopes.md) | Complete |
-| 06 | [Environment, properties, and profiles](chapters/06-environment-properties-and-profiles.md) | Complete |
-| 07 | [Resources, events, and internationalization](chapters/07-resources-events-and-internationalization.md) | Complete |
-| 08 | [SpEL and type conversion](chapters/08-spel-and-type-conversion.md) | Complete |
-| 09 | [AOP, proxies, advice, and pointcuts](chapters/09-aop-proxies-advice-and-pointcuts.md) | Complete |
-| 10 | [Validation, data binding, and formatting](chapters/10-validation-data-binding-and-formatting.md) | Complete |
-| 11 | [Spring JDBC and data access](chapters/11-spring-jdbc-and-data-access.md) | Complete |
-| 12 | [ORM, JPA, and Hibernate integration](chapters/12-orm-jpa-and-hibernate-integration.md) | Complete |
-| 13 | [Transaction management and consistency](chapters/13-transaction-management-and-consistency.md) | Complete |
-| 14 | [Spring MVC architecture and setup](chapters/14-spring-mvc-architecture-and-setup.md) | Complete |
-| 15 | [MVC controllers, routes, and request data](chapters/15-mvc-controllers-routes-and-request-data.md) | Complete |
-| 16 | [HTTP message conversion and JSON](chapters/16-http-message-conversion-and-json.md) | Complete |
-| 17 | [Form handling, validation, and view models](chapters/17-form-handling-validation-and-view-models.md) | Complete |
-| 18 | [Exception handling, interceptors, and filters](chapters/18-exception-handling-interceptors-and-filters.md) | Complete |
-| 19 | [REST API design with Spring MVC](chapters/19-rest-api-design-with-spring-mvc.md) | Complete |
-| 20 | [Async processing, scheduling, and events](chapters/20-async-processing-scheduling-and-events.md) | Complete |
-| 21 | [WebSocket and STOMP messaging](chapters/21-websocket-and-stomp-messaging.md) | Complete |
-| 22 | [Spring WebFlux and reactive foundations](chapters/22-spring-webflux-and-reactive-foundations.md) | Complete |
-| 23 | [HTTP clients and service integration](chapters/23-http-clients-and-service-integration.md) | Complete |
-| 24 | [Testing Spring Core and MVC applications](chapters/24-testing-spring-core-and-mvc-applications.md) | Complete |
-| 25 | [Security integration and application boundaries](chapters/25-security-integration-and-application-boundaries.md) | Complete |
-| 26 | [Performance, caching, and resource management](chapters/26-performance-caching-and-resource-management.md) | Complete |
-| 27 | [Configuration, logging, and production readiness](chapters/27-configuration-logging-and-production-readiness.md) | Complete |
-| 28 | [Capstone and practice challenges](chapters/28-capstone-and-practice-challenges.md) | Complete |
-| 29 | [Glossary, troubleshooting, and learning path](chapters/29-glossary-troubleshooting-and-learning-path.md) | Complete |
+| 00 | [Java and web foundations](notes/00-java-and-web-foundations.md) | Complete |
+| 01 | [Spring Framework overview and architecture](notes/01-spring-framework-overview-and-architecture.md) | Complete |
+| 02 | [IoC container and application context](notes/02-ioc-container-and-application-context.md) | Complete |
+| 03 | [Beans, configuration, and lifecycle](notes/03-beans-configuration-and-lifecycle.md) | Complete |
+| 04 | [Dependency injection and autowiring](notes/04-dependency-injection-and-autowiring.md) | Complete |
+| 05 | [Component scanning and bean scopes](notes/05-component-scanning-and-bean-scopes.md) | Complete |
+| 06 | [Environment, properties, and profiles](notes/06-environment-properties-and-profiles.md) | Complete |
+| 07 | [Resources, events, and internationalization](notes/07-resources-events-and-internationalization.md) | Complete |
+| 08 | [SpEL and type conversion](notes/08-spel-and-type-conversion.md) | Complete |
+| 09 | [AOP, proxies, advice, and pointcuts](notes/09-aop-proxies-advice-and-pointcuts.md) | Complete |
+| 10 | [Validation, data binding, and formatting](notes/10-validation-data-binding-and-formatting.md) | Complete |
+| 11 | [Spring JDBC and data access](notes/11-spring-jdbc-and-data-access.md) | Complete |
+| 12 | [ORM, JPA, and Hibernate integration](notes/12-orm-jpa-and-hibernate-integration.md) | Complete |
+| 13 | [Transaction management and consistency](notes/13-transaction-management-and-consistency.md) | Complete |
+| 14 | [Spring MVC architecture and setup](notes/14-spring-mvc-architecture-and-setup.md) | Complete |
+| 15 | [MVC controllers, routes, and request data](notes/15-mvc-controllers-routes-and-request-data.md) | Complete |
+| 16 | [HTTP message conversion and JSON](notes/16-http-message-conversion-and-json.md) | Complete |
+| 17 | [Form handling, validation, and view models](notes/17-form-handling-validation-and-view-models.md) | Complete |
+| 18 | [Exception handling, interceptors, and filters](notes/18-exception-handling-interceptors-and-filters.md) | Complete |
+| 19 | [REST API design with Spring MVC](notes/19-rest-api-design-with-spring-mvc.md) | Complete |
+| 20 | [Async processing, scheduling, and events](notes/20-async-processing-scheduling-and-events.md) | Complete |
+| 21 | [WebSocket and STOMP messaging](notes/21-websocket-and-stomp-messaging.md) | Complete |
+| 22 | [Spring WebFlux and reactive foundations](notes/22-spring-webflux-and-reactive-foundations.md) | Complete |
+| 23 | [HTTP clients and service integration](notes/23-http-clients-and-service-integration.md) | Complete |
+| 24 | [Testing Spring Core and MVC applications](notes/24-testing-spring-core-and-mvc-applications.md) | Complete |
+| 25 | [Security integration and application boundaries](notes/25-security-integration-and-application-boundaries.md) | Complete |
+| 26 | [Performance, caching, and resource management](notes/26-performance-caching-and-resource-management.md) | Complete |
+| 27 | [Configuration, logging, and production readiness](notes/27-configuration-logging-and-production-readiness.md) | Complete |
+| 28 | [Capstone and practice challenges](notes/28-capstone-and-practice-challenges.md) | Complete |
+| 29 | [Glossary, troubleshooting, and learning path](notes/29-glossary-troubleshooting-and-learning-path.md) | Complete |
 
 “Complete” means the chapter has explanations, runnable or clearly scoped examples, exercises with answers, and a challenge with a worked solution. During authoring, “Planned” indicated an empty placeholder waiting for its turn in the sequence.
 
